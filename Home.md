@@ -1,1 +1,2 @@
-Снэп‑мап это телеграм‑мини‑приложение с геймифицированными фото‑квестами, где ИИ ежедневно и еженедельно выдаёт задания на съёмку реальных объектов, проверяет снимки и начисляет внутреннюю валюту «снэпы» за успешные сабмиты.
+FIGMA: https://www.figma.com/design/NzOIfnuYDajQqA9IWSAbOz/muhyrla-board?node-id=311-219&t=yYCpjdSLg1IvIEQu-1
+BACKLOG: https://docs.google.com/spreadsheets/d/1lAYWsB7G4-2Dekspku5QkYMIYISo-jjbEF-HCXzEGSQ/edit?usp=sharing
